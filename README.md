@@ -107,3 +107,7 @@ dataset.
   via a targeted stress test (see `LORA_RESULTS_SUMMARY.md`) rather than against an external
   corpus, and isn't included in the results table above for that reason.
 - No significance testing beyond the Wilson intervals noted for the small benchmarks.
+
+## About
+
+Developed by Tarek Nasrallah during a research internship at Prof. Ali Chehab's lab, Department of Electrical and Computer Engineering, American University of Beirut (June to August 2026).
